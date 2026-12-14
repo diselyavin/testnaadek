@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f4f0e8">
+  <meta name="description" content="Тест на адекватность имени Масловского — экспериментальный опросник по психологическим шкалам.">
+  <title>Тест на адекватность имени Масловского</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="shell">
+    <header class="hero">
+      <div class="eyebrow">АВТОРСКИЙ ОПРОСНИК · 50 УТВЕРЖДЕНИЙ</div>
+      <h1>Тест на адекватность <span>имени Масловского</span></h1>
+      <p class="subtitle">Адекватность по шкалам</p>
+      <p class="intro">50 утверждений. 6 отдельных шкал. Немного унитазного абсурда — и попытка честно посмотреть на собственные привычки мышления и поведения.</p>
+      <div class="meta"><span>≈ 8–12 минут</span><span>Ответы обрабатываются в этом браузере</span><span>Без регистрации</span></div>
+    </header>
+
+    <section class="notice">
+      <strong>Важно</strong>
+      <p>Это авторский экспериментальный опросник, а не стандартизированный или научно валидированный психодиагностический инструмент. Он не определяет, «нормальный» ли человек, не ставит диагнозы и не заменяет консультацию специалиста. Результаты — только описание ваших ответов в рамках этих утверждений.</p>
+    </section>
+
+    <section id="start" class="panel start-panel">
+      <h2>Как отвечать</h2>
+      <p>Оцените, насколько каждое утверждение обычно соответствует вам. Отвечайте про типичное поведение, а не про лучший или худший день. Здесь нет «правильных» ответов.</p>
+      <div class="scale-legend">
+        <span><b>1</b> Совсем не про меня</span>
+        <span><b>2</b> Скорее не про меня</span>
+        <span><b>3</b> И да, и нет</span>
+        <span><b>4</b> Скорее про меня</span>
+        <span><b>5</b> Точно про меня</span>
+      </div>
+      <button id="begin" class="primary">Начать тест <span>→</span></button>
+    </section>
+
+    <section id="quiz" hidden>
+      <div class="progress-wrap">
+        <div class="progress-label"><span id="progressText">Вопрос 1 из 50</span><span id="progressPct">2%</span></div>
+        <div class="progress"><div id="progressBar"></div></div>
+      </div>
+      <div id="questionCard" class="panel question-card">
+        <div class="q-meta"><span id="scaleName"></span><span id="qNumber"></span></div>
+        <h2 id="questionText"></h2>
+        <div id="answers" class="answers">
+          <button class="answer" data-value="1"><b>1</b><span>Совсем не про меня</span></button>
+          <button class="answer" data-value="2"><b>2</b><span>Скорее не про меня</span></button>
+          <button class="answer" data-value="3"><b>3</b><span>И да, и нет</span></button>
+          <button class="answer" data-value="4"><b>4</b><span>Скорее про меня</span></button>
+          <button class="answer" data-value="5"><b>5</b><span>Точно про меня</span></button>
+        </div>
+        <div class="nav">
+          <button id="prev" class="secondary">← Назад</button>
+          <button id="next" class="primary" disabled>Далее →</button>
+        </div>
+      </div>
+      <p class="privacy-note">Ваши ответы не отправляются на сервер и не сохраняются после закрытия или обновления страницы.</p>
+    </section>
+
+    <section id="results" hidden>
+      <div class="result-heading">
+        <div class="eyebrow">ВАШ РЕЗУЛЬТАТ</div>
+        <h2>Профиль по шкалам</h2>
+        <p>Это описательные баллы по вашим ответам, а не рейтинг адекватности и не сравнение с другими людьми.</p>
+      </div>
+      <div class="overall panel">
+        <div><span class="muted">Общий исследовательский индекс</span><div class="big-score" id="overallScore">—<small>/100</small></div></div>
+        <p>Среднее пяти шкал адаптивных навыков. Показатель подавления эмоций вынесен отдельно и в общий индекс не входит.</p>
+      </div>
+      <div id="scaleResults" class="scale-results"></div>
+      <div class="panel interpretation">
+        <h3>Как читать профиль</h3>
+        <p>Смотрите прежде всего на различия между своими шкалами и на конкретные утверждения. Высокий балл по шкале подавления эмоций означает более частое сокрытие или сдерживание выражения чувств — это не «плюс» и не «минус» само по себе: значение зависит от ситуации, гибкости и последствий.</p>
+        <p>Для остальных шкал более высокий балл означает, что вы чаще отмечали соответствующие навыки. Но без проверки надёжности, валидности и норм нельзя делать выводы о психологическом здоровье или «адекватности» в целом.</p>
+      </div>
+      <div class="actions"><button id="print" class="primary">Распечатать результат</button><button id="restart" class="secondary">Пройти заново</button></div>
+      <p class="disclaimer-small">Тест на адекватность имени Масловского · экспериментальная версия 1.0</p>
+    </section>
+
+    <footer>
+      <span>Тест на адекватность имени Масловского</span>
+      <span>Экспериментальный проект · версия 1.0</span>
+    </footer>
+  </main>
+  <script src="questions.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
